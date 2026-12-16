@@ -1,0 +1,6 @@
+{
+  "name": "JanSewa Desk",
+  "description": "Offline billing, customer udhaar khata, form status tracker, and PDF/WhatsApp receipt manager for Jan Sewa Kendra shops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
